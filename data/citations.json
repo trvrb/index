@@ -894,12 +894,11 @@
         "2022": 25,
         "2023": 13,
         "2024": 6,
-        "2025": 5,
-        "2026": 3
+        "2025": 4,
+        "2026": 4
       },
-      "fetched_at": "2026-10-31T09:24:33.863205+00:00",
-      "scraped_at": "2026-11-09T09:23:42.413078+00:00",
-      "stale": true
+      "fetched_at": "2026-12-03T18:20:55.965641+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "Mapping person-to-person variation in viral mutations that escape polyclonal serum targeting influenza hemagglutinin",
@@ -1672,17 +1671,16 @@
       "title": "Positive selection underlies repeated knockout of ORF8 in SARS-CoV-2 evolution",
       "citation_id": "RIi-1pAAAAAJ:WJVC3Jt7v1AC",
       "pub_year": 2024,
-      "total_citations": 43,
-      "listed_citations": null,
+      "total_citations": 44,
+      "listed_citations": 44,
       "citations_by_year": {
         "2023": 1,
         "2024": 10,
         "2025": 17,
-        "2026": 15
+        "2026": 16
       },
-      "fetched_at": "2026-10-11T08:46:50.438708+00:00",
-      "scraped_at": "2026-11-06T09:19:55.807222+00:00",
-      "stale": true
+      "fetched_at": "2026-12-03T18:17:30.328764+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "SwabExpress: an end-to-end protocol for extraction-free COVID-19 testing",
@@ -1985,19 +1983,18 @@
       "title": "Characterising the epidemic spread of influenza A/H3N2 within a city through phylogenetics",
       "citation_id": "RIi-1pAAAAAJ:5Ul4iDaHHb8C",
       "pub_year": 2020,
-      "total_citations": 32,
-      "listed_citations": null,
+      "total_citations": 33,
+      "listed_citations": 33,
       "citations_by_year": {
         "2021": 7,
         "2022": 4,
         "2023": 5,
         "2024": 5,
         "2025": 7,
-        "2026": 4
+        "2026": 5
       },
-      "fetched_at": "2026-10-11T08:47:24.684864+00:00",
-      "scraped_at": "2026-11-17T09:20:19.119861+00:00",
-      "stale": true
+      "fetched_at": "2026-12-03T18:17:40.641300+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "Estimating the reproduction number and transmission heterogeneity from the size distribution of clusters of identical pathogen sequences",
@@ -2018,36 +2015,34 @@
       "title": "Genomic surveillance of SARS-CoV-2 Omicron variants on a university campus",
       "citation_id": "RIi-1pAAAAAJ:gsN89kCJA0AC",
       "pub_year": 2022,
-      "total_citations": 29,
-      "listed_citations": null,
+      "total_citations": 30,
+      "listed_citations": 30,
       "citations_by_year": {
         "2022": 3,
         "2023": 9,
         "2024": 9,
         "2025": 4,
-        "2026": 4
+        "2026": 5
       },
-      "fetched_at": "2026-10-11T08:47:28.944592+00:00",
-      "scraped_at": "2026-11-12T09:20:19.194740+00:00",
-      "stale": true
+      "fetched_at": "2026-12-03T18:17:50.920214+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "SARS-CoV-2 epidemiology on a public university campus in Washington State",
       "citation_id": "RIi-1pAAAAAJ:N5tVd3kTz84C",
       "pub_year": 2021,
-      "total_citations": 28,
-      "listed_citations": null,
+      "total_citations": 29,
+      "listed_citations": 29,
       "citations_by_year": {
         "2021": 2,
         "2022": 7,
         "2023": 6,
         "2024": 8,
         "2025": 4,
-        "2026": 1
+        "2026": 2
       },
-      "fetched_at": "2026-10-11T08:47:33.251005+00:00",
-      "scraped_at": "2026-11-17T09:20:19.119861+00:00",
-      "stale": true
+      "fetched_at": "2026-12-03T18:18:01.215492+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "Geography and host species shape the evolutionary dynamics of U genogroup infectious hematopoietic necrosis virus",
@@ -2153,15 +2148,14 @@
       "title": "High-throughput neutralization measurements correlate strongly with evolutionary success of human influenza strains",
       "citation_id": "RIi-1pAAAAAJ:HeT0ZceujKMC",
       "pub_year": 2026,
-      "total_citations": 22,
-      "listed_citations": 22,
+      "total_citations": 23,
+      "listed_citations": 23,
       "citations_by_year": {
         "2025": 5,
-        "2026": 17
+        "2026": 18
       },
-      "fetched_at": "2026-10-21T09:34:29.904708+00:00",
-      "scraped_at": "2026-11-17T09:20:19.119861+00:00",
-      "stale": true
+      "fetched_at": "2026-12-03T18:18:11.490759+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "Nomenclature for tracking of genetic variation of seasonal influenza viruses",
@@ -2180,18 +2174,17 @@
       "title": "Diagnostic accuracy of an at-home, rapid self-test for influenza: prospective comparative accuracy study",
       "citation_id": "RIi-1pAAAAAJ:ZuybSZzF8UAC",
       "pub_year": 2022,
-      "total_citations": 22,
-      "listed_citations": 22,
+      "total_citations": 23,
+      "listed_citations": 23,
       "citations_by_year": {
         "2022": 6,
         "2023": 1,
         "2024": 2,
         "2025": 9,
-        "2026": 4
+        "2026": 5
       },
-      "fetched_at": "2026-10-31T09:27:05.297683+00:00",
-      "scraped_at": "2026-11-17T09:20:19.119861+00:00",
-      "stale": true
+      "fetched_at": "2026-12-03T18:18:21.689859+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "Interactions among 17 respiratory pathogens: a cross-sectional study using clinical and community surveillance data",
@@ -2213,17 +2206,16 @@
       "title": "Local-scale phylodynamics reveal differential community impact of SARS-CoV-2 in a metropolitan US county",
       "citation_id": "RIi-1pAAAAAJ:tuHXwOkdijsC",
       "pub_year": 2024,
-      "total_citations": 21,
-      "listed_citations": 21,
+      "total_citations": 22,
+      "listed_citations": 22,
       "citations_by_year": {
         "2023": 4,
         "2024": 3,
         "2025": 8,
-        "2026": 6
+        "2026": 7
       },
-      "fetched_at": "2026-10-31T09:27:15.400410+00:00",
-      "scraped_at": "2026-11-17T09:20:19.119861+00:00",
-      "stale": true
+      "fetched_at": "2026-12-03T18:18:31.962282+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "Overdispersion of the molecular clock varies between yeast, Drosophila and mammals",
@@ -2254,17 +2246,16 @@
       "title": "Sentinel surveillance system implementation and evaluation for SARS-CoV-2 genomic data, Washington, USA, 2020\u20132021",
       "citation_id": "RIi-1pAAAAAJ:MLfJN-KU85MC",
       "pub_year": 2023,
-      "total_citations": 20,
-      "listed_citations": 20,
+      "total_citations": 21,
+      "listed_citations": 21,
       "citations_by_year": {
         "2023": 2,
         "2024": 6,
         "2025": 6,
-        "2026": 5
+        "2026": 6
       },
-      "fetched_at": "2026-10-12T17:23:11.496005+00:00",
-      "scraped_at": "2026-11-12T09:20:19.194740+00:00",
-      "stale": true
+      "fetched_at": "2026-12-03T18:18:42.372753+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "Trends in risk factors and symptoms associated with SARS-CoV-2 and rhinovirus test positivity in King County, Washington, June 2020 to July 2022",
@@ -2311,18 +2302,17 @@
       "title": "A remote household\u2010based approach to influenza self\u2010testing and antiviral treatment",
       "citation_id": "RIi-1pAAAAAJ:WqliGbK-hY8C",
       "pub_year": 2021,
-      "total_citations": 17,
-      "listed_citations": 17,
+      "total_citations": 18,
+      "listed_citations": 18,
       "citations_by_year": {
         "2022": 3,
         "2023": 1,
         "2024": 4,
         "2025": 4,
-        "2026": 5
+        "2026": 6
       },
-      "fetched_at": "2026-10-31T09:27:35.592006+00:00",
-      "scraped_at": "2026-11-17T09:20:19.119861+00:00",
-      "stale": true
+      "fetched_at": "2026-12-03T18:18:52.654306+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "Cross-Sectional Prevalence of SARS-CoV-2 Among Skilled Nursing Facility Employees and Residents Across Facilities in Seattle: Weil et al.",
@@ -2380,16 +2370,15 @@
       "title": "Seasonal influenza circulation patterns and projections for February 2024 to February 2025",
       "citation_id": "RIi-1pAAAAAJ:Bg7qf7VwUHIC",
       "pub_year": 2024,
-      "total_citations": 14,
-      "listed_citations": 14,
+      "total_citations": 15,
+      "listed_citations": 15,
       "citations_by_year": {
         "2024": 1,
-        "2025": 9,
+        "2025": 10,
         "2026": 4
       },
-      "fetched_at": "2026-10-12T17:23:33.566627+00:00",
-      "scraped_at": "2026-11-12T09:20:19.194740+00:00",
-      "stale": true
+      "fetched_at": "2026-12-03T18:19:02.922699+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "Estimating vaccine-driven selection in seasonal influenza",
@@ -2496,17 +2485,17 @@
       "title": "Seattle Flu Study-Swab and Send: Study protocol for at-home surveillance methods to estimate the burden of respiratory pathogens on a City-Wide Scale",
       "citation_id": "RIi-1pAAAAAJ:B3FOqHPlNUQC",
       "pub_year": 2020,
-      "total_citations": 11,
-      "listed_citations": 11,
+      "total_citations": 12,
+      "listed_citations": 12,
       "citations_by_year": {
         "2020": 4,
         "2021": 3,
         "2022": 2,
-        "2023": 2
+        "2023": 2,
+        "2026": 1
       },
-      "fetched_at": "2026-10-12T17:23:52.801911+00:00",
-      "scraped_at": "2026-11-12T09:20:19.194740+00:00",
-      "stale": true
+      "fetched_at": "2026-12-03T18:19:13.211376+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "Did a single amino acid change make Ebola virus more virulent?",
@@ -2606,60 +2595,57 @@
       "title": "Changing genomic epidemiology of COVID-19 in long-term care facilities during the 2020\u20132022 pandemic, Washington State",
       "citation_id": "RIi-1pAAAAAJ:_FM0Bhl9EiAC",
       "pub_year": 2024,
-      "total_citations": 8,
-      "listed_citations": 8,
+      "total_citations": 9,
+      "listed_citations": 9,
       "citations_by_year": {
         "2024": 1,
         "2025": 4,
-        "2026": 3
+        "2026": 4
       },
-      "fetched_at": "2026-10-12T17:24:03.443145+00:00",
-      "scraped_at": "2026-11-17T09:20:19.119861+00:00",
-      "stale": true
+      "fetched_at": "2026-12-03T18:19:23.458737+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "Bayesian nonparametric clustering in phylogenetics: modeling antigenic evolution in influenza",
       "citation_id": "RIi-1pAAAAAJ:O3NaXMp0MMsC",
       "pub_year": 2018,
-      "total_citations": 8,
-      "listed_citations": 8,
+      "total_citations": 9,
+      "listed_citations": 9,
       "citations_by_year": {
         "2019": 3,
         "2020": 2,
         "2021": 1,
         "2023": 1,
-        "2025": 1
+        "2025": 1,
+        "2026": 1
       },
-      "fetched_at": "2026-10-12T17:24:05.572032+00:00",
-      "scraped_at": "2026-11-06T09:19:55.807222+00:00",
-      "stale": true
+      "fetched_at": "2026-12-03T18:19:33.764053+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "Seasonal influenza viruses show distinct adaptive dynamics during growth in chicken eggs",
       "citation_id": "RIi-1pAAAAAJ:LhH-TYMQEocC",
       "pub_year": 2025,
-      "total_citations": 7,
-      "listed_citations": 7,
+      "total_citations": 8,
+      "listed_citations": 8,
       "citations_by_year": {
-        "2026": 6
+        "2026": 7
       },
-      "fetched_at": "2026-11-03T09:24:02.114480+00:00",
-      "scraped_at": "2026-11-17T09:20:19.119861+00:00",
-      "stale": true
+      "fetched_at": "2026-12-03T18:19:44.059046+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "Clinical and Genomic Epidemiology of Coxsackievirus A21 and Enterovirus D68 in Homeless Shelters, King County, Washington, USA, 2019\u20132021",
       "citation_id": "RIi-1pAAAAAJ:dBIO0h50nwkC",
       "pub_year": 2024,
-      "total_citations": 7,
-      "listed_citations": 7,
+      "total_citations": 8,
+      "listed_citations": 8,
       "citations_by_year": {
         "2025": 2,
-        "2026": 5
+        "2026": 6
       },
-      "fetched_at": "2026-10-12T17:24:07.694583+00:00",
-      "scraped_at": "2026-11-17T09:20:19.119861+00:00",
-      "stale": true
+      "fetched_at": "2026-12-03T18:19:54.361053+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "Comparative diagnostic utility of SARS-CoV-2 rapid antigen and molecular testing in a community setting",
@@ -2749,16 +2735,15 @@
       "title": "Quantifying plasmid movement in drug-resistantShigellaspecies using phylodynamic inference",
       "citation_id": "RIi-1pAAAAAJ:F9fV5C73w3QC",
       "pub_year": 2025,
-      "total_citations": 5,
-      "listed_citations": 5,
+      "total_citations": 6,
+      "listed_citations": 6,
       "citations_by_year": {
         "2023": 1,
         "2024": 1,
-        "2026": 3
+        "2026": 4
       },
-      "fetched_at": "2026-10-12T17:24:24.923104+00:00",
-      "scraped_at": "2026-11-17T09:20:19.119861+00:00",
-      "stale": true
+      "fetched_at": "2026-12-03T18:20:04.605522+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "Nonparametric Bayesian grouping methods for spatial time-series data",
@@ -2779,14 +2764,13 @@
       "title": "Viral introductions and return to baseline sexual behaviors maintain low-level mpox incidence in Los Angeles",
       "citation_id": "RIi-1pAAAAAJ:r_AWSJRzSzQC",
       "pub_year": 2026,
-      "total_citations": 4,
-      "listed_citations": 4,
+      "total_citations": 5,
+      "listed_citations": 5,
       "citations_by_year": {
-        "2026": 4
+        "2026": 5
       },
-      "fetched_at": "2026-10-31T09:28:26.056790+00:00",
-      "scraped_at": "2026-11-03T09:19:30.236731+00:00",
-      "stale": true
+      "fetched_at": "2026-12-03T18:20:14.887593+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "Nextstrain automates real-time phylodynamic analysis of open data for endemic and emerging pathogens",
@@ -2848,15 +2832,13 @@
       "title": "SARS-CoV-2 diversity and transmission on a university campus across two academic years during the pandemic",
       "citation_id": "RIi-1pAAAAAJ:XvxMoLDsR5gC",
       "pub_year": 2025,
-      "total_citations": 3,
-      "listed_citations": 3,
+      "total_citations": 4,
+      "listed_citations": 4,
       "citations_by_year": {
-        "2025": 1,
-        "2026": 2
+        "2026": 4
       },
-      "fetched_at": "2026-10-12T17:24:42.025931+00:00",
-      "scraped_at": "2026-11-17T09:20:19.119861+00:00",
-      "stale": true
+      "fetched_at": "2026-12-03T18:20:25.190417+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "Genomic analysis of nCoV spread. Situation report 2020-01-23.",
@@ -2978,12 +2960,13 @@
       "title": "Characterizing the informativeness of pathogen genome sequence datasets about transmission between population groups",
       "citation_id": "RIi-1pAAAAAJ:P7Ujq4OLJYoC",
       "pub_year": 2026,
-      "total_citations": 0,
-      "listed_citations": 0,
-      "citations_by_year": {},
-      "fetched_at": "2026-10-12T17:22:49.850496+00:00",
-      "scraped_at": "2026-11-17T09:20:19.119861+00:00",
-      "stale": true
+      "total_citations": 1,
+      "listed_citations": 1,
+      "citations_by_year": {
+        "2026": 1
+      },
+      "fetched_at": "2026-12-03T18:20:35.415340+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "antigen-prime: Simulating coupled genetic and antigenic evolution of influenza virus",
@@ -3001,12 +2984,13 @@
       "title": "Fitness flux in SARS-CoV-2 and influenza H3N2",
       "citation_id": "RIi-1pAAAAAJ:LgRImbQfgY4C",
       "pub_year": 2026,
-      "total_citations": 0,
-      "listed_citations": 0,
-      "citations_by_year": {},
-      "fetched_at": "2026-10-12T17:22:49.850498+00:00",
-      "scraped_at": "2026-11-12T09:20:19.194740+00:00",
-      "stale": true
+      "total_citations": 1,
+      "listed_citations": 1,
+      "citations_by_year": {
+        "2026": 1
+      },
+      "fetched_at": "2026-12-03T18:20:45.665711+00:00",
+      "scraped_at": "2026-12-03T00:53:02.437507+00:00"
     },
     {
       "title": "RSV Molecular Epidemiology Pre\u2010and Post\u2010COVID\u201019 Pandemic Periods in Seattle, Washington, USA",
