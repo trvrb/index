@@ -20,18 +20,22 @@ pip install -r requirements.txt
 
 ### Automated daily updates
 
-A GitHub Actions workflow (`.github/workflows/update.yml`) runs daily at 09:17 UTC. It scrapes Scholar for papers whose counts changed, refits the model, commits `data/citations.json` and `data/citation_rates.json` to `main` as `github-actions[bot]`, and requests a Pages build. Pushes made with the workflow's token don't rebuild Pages on their own.
+A launchd agent on a Mac runs `scripts/local-update.sh` daily at 10:17 local time. It scrapes Scholar for papers whose counts changed, refits the model, and commits and pushes `data/citations.json` and `data/citation_rates.json` to `main`, which rebuilds the site.
 
 ```bash
-gh workflow run update.yml                    # dry run: results uploaded as an artifact, nothing committed
-gh workflow run update.yml -f dry_run=false   # update the site now
+scripts/install-local-update.sh              # install, or update after editing local-update.sh
+scripts/install-local-update.sh --uninstall  # remove the schedule
+launchctl kickstart gui/$(id -u)/com.github.trvrb.index-update   # run now
+tail -f ~/Library/Logs/index-update.log      # watch a run
 ```
 
+- **Why not GitHub Actions:** since early November 2026, Scholar puts a browser verification check in front of paper detail pages. The scrape gets through with the cookies of a Chrome session that has passed the check, which a runner doesn't have. `.github/workflows/update.yml` did this job until then; it's kept but disabled.
+- **Where it runs:** in its own clone under `~/Library/Application Support/index-update`, starting each run from `origin/main`, so it never touches your working copy. `git pull` to get its commits.
 - **Request budget:** each run makes at most 80 requests and stops at the first sign of rate limiting, keeping what it fetched. Papers left pending go first next run. A day with no changes costs 2 requests.
 - **Days without a Scholar refresh:** Scholar refreshes citation counts every few days. If no paper's listed count changed, the run ends without a commit, and timestamps stay at the last refresh so the current-year rate isn't diluted.
-- **Refused days:** Scholar refuses some of GitHub's runner IP addresses. When it refuses the paper list, the run is skipped quietly (exit 75, shown as a warning) and the next day catches up.
-- **Notifications:** a run fails, and GitHub emails you, if the data hasn't changed in two weeks, a paper has been pending for two weeks, or the paper list fails its safety checks.
-- **Who writes `data/`:** the bot is the normal writer. If you run the scraper locally, `git pull` first and push promptly. For experiments, write elsewhere with `-o results/citations.json`.
+- **Refused days:** when Scholar refuses the paper list, the run is skipped quietly and the next day catches up.
+- **Notifications:** a macOS notification appears if a run fails, Scholar asks for verification again (open any paper on your profile in Chrome, and the next run retries), the data hasn't changed in two weeks, or a paper has been pending for two weeks.
+- **Who writes `data/`:** the daily job is the normal writer. If you run the scraper by hand, `git pull` first and push promptly. For experiments, write elsewhere with `-o results/citations.json`.
 
 ### 1. Scrape citation data from Google Scholar
 
@@ -63,7 +67,7 @@ Scholar rate-limits after about 100 requests, so the scraper avoids requests it 
 - **Block pages:** Google sometimes serves its CAPTCHA page with a normal status. The scraper treats it as a rate limit and never overwrites a paper with an empty page.
 - **Model warnings:** `python -m model.rates` warns when stored counts are behind Scholar's.
 
-Other options: `--max-requests`, `--max-retries` (attempts per page when rate limited), `--delay` (seconds between requests), and `--no-cookies`. Without `--no-cookies`, the scraper loads your Google cookies from Chrome, Firefox or Safari if it can. Cookies aren't required for public profiles.
+Other options: `--max-requests`, `--max-retries` (attempts per page when rate limited), `--delay` (seconds between requests), and `--no-cookies`. Without `--no-cookies`, the scraper loads your Google cookies from Chrome, Firefox or Safari if it can (this needs `browser-cookie3`, which is in `requirements.txt`). The paper list loads without cookies, but detail pages need those of a browser that has passed Scholar's verification check; if they're refused, open any paper on the profile in that browser and retry.
 
 ### 2. Estimate citation rates and forecasts
 
@@ -118,8 +122,11 @@ index/
 ├── data/
 │   ├── citations.json       # Scrape state: per-paper citation histograms
 │   └── citation_rates.json  # Model output for GitHub Pages
+├── scripts/
+│   ├── local-update.sh          # Daily scrape, model, commit and push
+│   └── install-local-update.sh  # Schedules it with launchd
 ├── .github/workflows/
-│   └── update.yml      # Daily scrape, model and commit
+│   └── update.yml      # The same job on GitHub Actions (disabled)
 ├── results/            # Local working outputs (gitignored)
 ├── ingest/             # Google Scholar scraper
 ├── model/

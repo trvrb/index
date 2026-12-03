@@ -1,5 +1,10 @@
 name: Update citation data
 
+# Disabled since 2026-12-02 (`gh workflow enable update.yml` turns it back on).
+# Scholar now puts a browser verification check in front of paper detail pages,
+# which a runner can't pass, and refuses most runner IP addresses for the paper
+# list. scripts/local-update.sh does this job from a Mac instead; see the README.
+#
 # Daily: scrapes Google Scholar for papers whose citation counts changed,
 # refits the model, and commits data/ to main. Run it by hand with:
 #   gh workflow run update.yml                    # dry run: results uploaded as an artifact
