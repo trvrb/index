@@ -1,36 +1,36 @@
 {
   "user_id": "RIi-1pAAAAAJ",
-  "scraped_at": "2026-12-08T18:18:36.624844+00:00",
+  "scraped_at": "2026-12-11T18:25:17.650556+00:00",
   "profile": {
-    "citations": 25540,
+    "citations": 25548,
     "h_index": 66,
     "i10_index": 135,
     "since_year": 2021,
-    "citations_since": 17395,
+    "citations_since": 17400,
     "h_index_since": 57,
     "i10_index_since": 122,
-    "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+    "scraped_at": "2026-12-11T18:23:24.782231+00:00"
   },
   "papers": [
     {
       "title": "Nextstrain: real-time tracking of pathogen evolution",
       "citation_id": "RIi-1pAAAAAJ:HoB7MX3m0LUC",
       "pub_year": 2018,
-      "total_citations": 4182,
-      "listed_citations": 4182,
+      "total_citations": 4184,
+      "listed_citations": 4184,
       "citations_by_year": {
         "2018": 15,
         "2019": 63,
         "2020": 448,
-        "2021": 860,
+        "2021": 861,
         "2022": 788,
         "2023": 574,
         "2024": 481,
         "2025": 423,
-        "2026": 466
+        "2026": 467
       },
-      "fetched_at": "2026-12-08T18:17:24.825863+00:00",
-      "scraped_at": "2026-12-08T18:17:24.825863+00:00"
+      "fetched_at": "2026-12-11T18:25:17.650556+00:00",
+      "scraped_at": "2026-12-11T18:25:17.650556+00:00"
     },
     {
       "title": "Multiplex PCR method for MinION and Illumina sequencing of Zika and other virus genomes directly from clinical samples",
@@ -51,7 +51,8 @@
         "2026": 156
       },
       "fetched_at": "2026-12-08T18:17:35.126270+00:00",
-      "scraped_at": "2026-12-08T18:17:35.126270+00:00"
+      "scraped_at": "2026-12-08T18:17:35.126270+00:00",
+      "stale": true
     },
     {
       "title": "Improving the accuracy of demographic and molecular clock model comparison while accommodating phylogenetic uncertainty",
@@ -77,7 +78,8 @@
         "2026": 61
       },
       "fetched_at": "2026-12-03T00:56:39.418385+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-08T18:17:14.533497+00:00",
+      "stale": true
     },
     {
       "title": "The early spread and epidemic ignition of HIV-1 in human populations",
@@ -101,7 +103,8 @@
         "2026": 63
       },
       "fetched_at": "2026-12-08T18:17:55.679170+00:00",
-      "scraped_at": "2026-12-08T18:17:55.679170+00:00"
+      "scraped_at": "2026-12-08T18:17:55.679170+00:00",
+      "stale": true
     },
     {
       "title": "Persistent HIV-1 replication maintains the tissue reservoir during therapy",
@@ -123,7 +126,7 @@
         "2026": 35
       },
       "fetched_at": "2026-12-08T18:18:05.835707+00:00",
-      "scraped_at": "2026-12-08T18:18:05.835707+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Global circulation patterns of seasonal influenza viruses vary with antigenic drift",
@@ -146,7 +149,7 @@
         "2026": 110
       },
       "fetched_at": "2026-12-07T18:18:17.133865+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Establishment and cryptic transmission of Zika virus in Brazil and the Americas",
@@ -168,7 +171,8 @@
         "2026": 42
       },
       "fetched_at": "2026-12-07T18:18:27.427468+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-08T18:17:14.533497+00:00",
+      "stale": true
     },
     {
       "title": "Viral phylodynamics",
@@ -193,7 +197,7 @@
         "2026": 64
       },
       "fetched_at": "2026-12-04T18:18:12.059100+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Genetic diversity and protective efficacy of the RTS, S/AS01 malaria vaccine",
@@ -216,7 +220,7 @@
         "2026": 45
       },
       "fetched_at": "2026-12-08T18:17:45.409120+00:00",
-      "scraped_at": "2026-12-08T18:17:45.409120+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "SARS-CoV-2 variants in patients with immunosuppression",
@@ -233,7 +237,8 @@
         "2026": 36
       },
       "fetched_at": "2026-12-07T18:18:48.031181+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-08T18:17:14.533497+00:00",
+      "stale": true
     },
     {
       "title": "Virus genomes reveal factors that spread and sustained the Ebola epidemic",
@@ -254,7 +259,7 @@
         "2026": 37
       },
       "fetched_at": "2026-12-03T00:54:51.603727+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Integrating influenza antigenic dynamics with molecular evolution",
@@ -278,7 +283,7 @@
         "2026": 70
       },
       "fetched_at": "2026-12-04T18:18:32.657017+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Unifying viral genetics and human transportation data to predict the global transmission dynamics of human influenza H3N2",
@@ -303,7 +308,7 @@
         "2026": 41
       },
       "fetched_at": "2026-12-03T00:53:55.167937+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Genomic epidemiology reveals multiple introductions of Zika virus into the United States",
@@ -324,7 +329,7 @@
         "2026": 25
       },
       "fetched_at": "2026-12-03T00:54:56.721912+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Urgent need for a non-discriminatory and non-stigmatizing nomenclature for monkeypox virus",
@@ -340,7 +345,8 @@
         "2026": 60
       },
       "fetched_at": "2026-12-08T18:18:16.098579+00:00",
-      "scraped_at": "2026-12-08T18:18:16.098579+00:00"
+      "scraped_at": "2026-12-08T18:18:16.098579+00:00",
+      "stale": true
     },
     {
       "title": "Ebola virus epidemiology, transmission, and evolution during seven months in Sierra Leone",
@@ -363,7 +369,7 @@
         "2026": 16
       },
       "fetched_at": "2026-12-07T18:18:58.336823+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "SARS-CoV-2 Variants of Interest and Concern naming scheme conducive for global discourse",
@@ -381,7 +387,7 @@
         "2026": 24
       },
       "fetched_at": "2026-12-03T00:55:37.798055+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "MERS-CoV spillover at the camel-human interface",
@@ -401,7 +407,7 @@
         "2026": 32
       },
       "fetched_at": "2026-12-05T18:18:09.664174+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Cryptic transmission of SARS-CoV-2 in Washington state",
@@ -419,7 +425,7 @@
         "2026": 16
       },
       "fetched_at": "2026-12-04T18:18:42.964837+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Genomic surveillance reveals multiple introductions of SARS-CoV-2 into Northern California",
@@ -437,7 +443,7 @@
         "2026": 20
       },
       "fetched_at": "2026-12-03T00:55:48.036417+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Deep mutational scanning of hemagglutinin helps predict evolutionary fates of human H3N2 influenza variants",
@@ -458,7 +464,7 @@
         "2026": 60
       },
       "fetched_at": "2026-12-04T18:18:53.308085+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Augur: a bioinformatics toolkit for phylogenetic analyses of human pathogens",
@@ -476,7 +482,7 @@
         "2026": 71
       },
       "fetched_at": "2026-12-05T18:18:19.939449+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Emergence and expansion of SARS-CoV-2 B. 1.526 after identification in New York",
@@ -494,7 +500,7 @@
         "2026": 12
       },
       "fetched_at": "2026-11-03T09:22:11.344847+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Prediction, dynamics, and visualization of antigenic phenotypes of seasonal influenza viruses",
@@ -517,7 +523,7 @@
         "2026": 24
       },
       "fetched_at": "2026-12-03T00:58:06.667037+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Global migration dynamics underlie evolution and persistence of human influenza A (H3N2)",
@@ -545,7 +551,7 @@
         "2026": 11
       },
       "fetched_at": "2026-12-03T00:55:01.842701+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Optimization of gene expression by natural selection",
@@ -574,7 +580,7 @@
         "2026": 18
       },
       "fetched_at": "2026-12-03T00:56:44.538663+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "The evolving SARS-CoV-2 epidemic in Africa: Insights from rapidly expanding genomic surveillance",
@@ -591,7 +597,8 @@
         "2026": 62
       },
       "fetched_at": "2026-12-08T18:18:26.375609+00:00",
-      "scraped_at": "2026-12-08T18:18:26.375609+00:00"
+      "scraped_at": "2026-12-08T18:18:26.375609+00:00",
+      "stale": true
     },
     {
       "title": "Evidence for limited early spread of COVID-19 within the United States, January\u2013February 2020",
@@ -609,7 +616,7 @@
         "2026": 4
       },
       "fetched_at": "2026-10-11T08:44:55.014927+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Twenty years of West Nile virus spread and evolution in the Americas visualized by Nextstrain",
@@ -628,7 +635,8 @@
         "2026": 22
       },
       "fetched_at": "2026-12-03T00:55:22.441352+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-08T18:17:14.533497+00:00",
+      "stale": true
     },
     {
       "title": "Eight challenges in phylodynamic inference",
@@ -652,7 +660,7 @@
         "2026": 10
       },
       "fetched_at": "2026-12-03T00:56:49.685680+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Predictive modeling of influenza shows the promise of applied evolutionary biology",
@@ -672,7 +680,7 @@
         "2026": 24
       },
       "fetched_at": "2026-12-03T00:58:11.801789+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Spike deep mutational scanning helps predict success of SARS-CoV-2 clades",
@@ -687,7 +695,7 @@
         "2026": 74
       },
       "fetched_at": "2026-12-04T18:19:03.597513+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Acute SARS-CoV-2 infections harbor limited within-host diversity and transmit via tight transmission bottlenecks",
@@ -704,7 +712,7 @@
         "2026": 24
       },
       "fetched_at": "2026-12-03T00:55:27.558759+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Nextflu: real-time tracking of seasonal influenza virus evolution in humans",
@@ -727,7 +735,7 @@
         "2026": 7
       },
       "fetched_at": "2026-12-03T00:58:16.973200+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Canalization of the evolutionary trajectory of the human influenza virus",
@@ -753,7 +761,7 @@
         "2026": 13
       },
       "fetched_at": "2026-12-03T00:56:54.809387+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Within-host evolution of human influenza virus",
@@ -773,7 +781,7 @@
         "2026": 15
       },
       "fetched_at": "2026-12-03T00:55:53.235179+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Comparison of symptoms and RNA levels in children and adults with SARS-CoV-2 infection in the community setting",
@@ -790,7 +798,7 @@
         "2026": 6
       },
       "fetched_at": "2026-12-03T00:56:59.927012+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Ten recommendations for supporting open pathogen genomic analysis in public health",
@@ -808,7 +816,7 @@
         "2026": 27
       },
       "fetched_at": "2026-12-05T18:18:40.502662+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Ebola virus transmission initiated by relapse of systemic Ebola virus disease",
@@ -826,7 +834,7 @@
         "2026": 32
       },
       "fetched_at": "2026-12-03T00:57:05.055737+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Rapid and parallel adaptive mutations in spike S1 drive clade success in SARS-CoV-2",
@@ -843,7 +851,7 @@
         "2026": 16
       },
       "fetched_at": "2026-12-03T00:58:22.148530+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Genome-wide evolutionary dynamics of influenza B viruses on a global scale",
@@ -863,7 +871,7 @@
         "2026": 12
       },
       "fetched_at": "2026-10-11T08:45:18.629458+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Evidence for adaptive evolution in the receptor-binding domain of seasonal coronaviruses OC43 and 229e",
@@ -880,7 +888,7 @@
         "2026": 9
       },
       "fetched_at": "2026-12-03T00:58:27.293053+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Early detection of Covid-19 through a citywide pandemic surveillance platform",
@@ -898,7 +906,7 @@
         "2026": 4
       },
       "fetched_at": "2026-12-03T18:20:55.965641+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Mapping person-to-person variation in viral mutations that escape polyclonal serum targeting influenza hemagglutinin",
@@ -917,7 +925,7 @@
         "2026": 22
       },
       "fetched_at": "2026-12-03T00:57:10.184535+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Viral factors in influenza pandemic risk assessment",
@@ -938,7 +946,7 @@
         "2026": 10
       },
       "fetched_at": "2026-12-08T18:18:36.624844+00:00",
-      "scraped_at": "2026-12-08T18:18:36.624844+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Spatial guilds in the Serengeti food web revealed by a Bayesian group model",
@@ -964,7 +972,7 @@
         "2026": 15
       },
       "fetched_at": "2026-12-07T18:19:18.901992+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Reassortment between influenza B lineages and the emergence of a coadapted PB1\u2013PB2\u2013HA gene complex",
@@ -987,7 +995,7 @@
         "2026": 5
       },
       "fetched_at": "2026-12-03T00:58:37.589747+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Strength and tempo of selection revealed in viral gene genealogies",
@@ -1013,7 +1021,7 @@
         "2026": 7
       },
       "fetched_at": "2026-12-03T00:57:20.462845+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Viral genomes reveal patterns of the SARS-CoV-2 outbreak in Washington State",
@@ -1031,7 +1039,7 @@
         "2026": 8
       },
       "fetched_at": "2026-10-31T09:25:04.148643+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Associations between severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) variants and risk of coronavirus disease 2019 (COVID-19) hospitalization among confirmed cases\u00a0\u2026",
@@ -1048,7 +1056,7 @@
         "2026": 6
       },
       "fetched_at": "2026-12-03T00:58:42.736168+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Characteristics of COVID-19 in homeless shelters: a community-based surveillance study",
@@ -1066,7 +1074,7 @@
         "2026": 2
       },
       "fetched_at": "2026-10-11T08:45:44.307893+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Integrating genotypes and phenotypes improves long-term forecasts of seasonal influenza A/H3N2 evolution",
@@ -1084,7 +1092,7 @@
         "2026": 28
       },
       "fetched_at": "2026-12-03T00:55:58.354315+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "The roles of competition and mutation in shaping antigenic and genetic diversity in influenza",
@@ -1109,7 +1117,24 @@
         "2026": 5
       },
       "fetched_at": "2026-12-03T00:56:03.469489+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
+    },
+    {
+      "title": "Integration of genomic sequencing into the response to the Ebola virus outbreak in Nord Kivu, Democratic Republic of the Congo",
+      "citation_id": "RIi-1pAAAAAJ:hkOj_22Ku90C",
+      "pub_year": 2021,
+      "total_citations": 90,
+      "listed_citations": 90,
+      "citations_by_year": {
+        "2021": 9,
+        "2022": 8,
+        "2023": 20,
+        "2024": 13,
+        "2025": 19,
+        "2026": 20
+      },
+      "fetched_at": "2026-12-03T00:58:47.879612+00:00",
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Dengue genetic divergence generates within-serotype antigenic variation, but serotypes dominate evolutionary dynamics",
@@ -1128,24 +1153,8 @@
         "2026": 15
       },
       "fetched_at": "2026-12-03T00:55:12.128934+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
-    },
-    {
-      "title": "Integration of genomic sequencing into the response to the Ebola virus outbreak in Nord Kivu, Democratic Republic of the Congo",
-      "citation_id": "RIi-1pAAAAAJ:hkOj_22Ku90C",
-      "pub_year": 2021,
-      "total_citations": 90,
-      "listed_citations": 90,
-      "citations_by_year": {
-        "2021": 9,
-        "2022": 8,
-        "2023": 20,
-        "2024": 13,
-        "2025": 19,
-        "2026": 20
-      },
-      "fetched_at": "2026-12-03T00:58:47.879612+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-08T18:17:14.533497+00:00",
+      "stale": true
     },
     {
       "title": "Comprehensive mapping of adaptation of the avian influenza polymerase protein PB2 to humans",
@@ -1164,7 +1173,7 @@
         "2026": 12
       },
       "fetched_at": "2026-12-04T18:19:13.887153+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "A Bayesian approach to infer recombination patterns in coronaviruses",
@@ -1181,7 +1190,7 @@
         "2026": 7
       },
       "fetched_at": "2026-12-03T00:58:53.020615+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Identification of low-and high-impact hemagglutinin amino acid substitutions that drive antigenic drift of influenza A (H1N1) viruses",
@@ -1204,7 +1213,7 @@
         "2026": 5
       },
       "fetched_at": "2026-12-03T00:59:03.317312+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Formation and Longevity of Chimeric and Duplicate Genes inDrosophila melanogaster",
@@ -1232,7 +1241,7 @@
         "2026": 3
       },
       "fetched_at": "2026-12-07T18:19:29.198112+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Underdetected dispersal and extensive local transmission drove the 2022 mpox epidemic",
@@ -1246,7 +1255,7 @@
         "2026": 26
       },
       "fetched_at": "2026-12-03T00:56:08.585862+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "The ability of single genes vs full genomes to resolve time and space in outbreak analysis",
@@ -1265,7 +1274,7 @@
         "2026": 11
       },
       "fetched_at": "2026-12-03T00:57:25.588070+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Modern-day SIV viral diversity generated by extensive recombination and cross-species transmission",
@@ -1286,7 +1295,7 @@
         "2026": 9
       },
       "fetched_at": "2026-12-03T00:55:32.679734+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Quantifying and mitigating the effect of preferential sampling on phylodynamic inference",
@@ -1309,7 +1318,7 @@
         "2026": 8
       },
       "fetched_at": "2026-12-03T00:56:13.706203+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "An atlas of continuous adaptive evolution in endemic human viruses",
@@ -1324,7 +1333,7 @@
         "2026": 28
       },
       "fetched_at": "2026-12-03T00:55:17.323393+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Impacts of human mobility on the citywide transmission dynamics of 18 respiratory viruses in pre-and post-COVID-19 pandemic years",
@@ -1338,7 +1347,7 @@
         "2026": 29
       },
       "fetched_at": "2026-12-03T00:56:18.829298+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Assessing phenotypic correlation through the multivariate phylogenetic latent liability model",
@@ -1361,7 +1370,7 @@
         "2026": 4
       },
       "fetched_at": "2026-10-11T08:46:14.182225+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Gene conversion as a source of nucleotide diversity in Plasmodium falciparum",
@@ -1391,7 +1400,7 @@
         "2026": 1
       },
       "fetched_at": "2026-10-11T08:46:18.465724+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "State-dependent evolutionary models reveal modes of solid tumour growth",
@@ -1406,7 +1415,7 @@
         "2026": 21
       },
       "fetched_at": "2026-10-31T09:25:54.638447+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Positive Selection in CD8+T-Cell Epitopes of Influenza Virus Nucleoprotein Revealed by a Comparative Analysis of Human and Swine Viral Lineages",
@@ -1429,7 +1438,7 @@
         "2026": 7
       },
       "fetched_at": "2026-10-11T08:46:22.724537+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Quantifying evolutionary constraints on B-cell affinity maturation",
@@ -1452,7 +1461,7 @@
         "2026": 2
       },
       "fetched_at": "2026-10-11T08:46:24.846357+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Antigenic drift and subtype interference shape A (H3N2) epidemic dynamics in the United States",
@@ -1467,7 +1476,7 @@
         "2026": 26
       },
       "fetched_at": "2026-12-03T00:59:08.461355+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Age-dependent heterogeneity in the antigenic effects of mutations to influenza hemagglutinin",
@@ -1482,7 +1491,7 @@
         "2026": 27
       },
       "fetched_at": "2026-11-03T09:23:31.942882+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Adaptive evolution and environmental durability jointly structure phylodynamic patterns in avian influenza viruses",
@@ -1506,7 +1515,7 @@
         "2026": 3
       },
       "fetched_at": "2026-12-03T00:59:13.660960+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Accelerated rates of intron gain/loss and protein evolution in duplicate genes in human and mouse malaria parasites",
@@ -1533,7 +1542,7 @@
         "2024": 3
       },
       "fetched_at": "2026-10-11T08:46:31.247782+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "The Seattle Flu Study: a multiarm community-based prospective study protocol for assessing influenza prevalence, transmission and genomic epidemiology",
@@ -1552,7 +1561,7 @@
         "2026": 4
       },
       "fetched_at": "2026-12-03T00:59:18.861018+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Year-letter genetic clade naming for SARS-CoV-2 on Nextstrain. org",
@@ -1568,7 +1577,7 @@
         "2024": 2
       },
       "fetched_at": "2026-10-11T08:46:33.379736+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "High-throughput sequencing-based neutralization assay reveals how repeated vaccinations impact titers to recent human H1N1 influenza strains",
@@ -1582,7 +1591,7 @@
         "2026": 27
       },
       "fetched_at": "2026-12-03T00:59:24.004824+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Explaining the geographical origins of seasonal influenza A (H3N2)",
@@ -1603,7 +1612,7 @@
         "2026": 2
       },
       "fetched_at": "2026-10-11T08:46:39.772737+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Adaptive impact of the chimeric gene Quetzalcoatl in Drosophila melanogaster",
@@ -1628,7 +1637,7 @@
         "2026": 4
       },
       "fetched_at": "2026-10-11T08:46:44.047735+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Positive selection underlies repeated knockout of ORF8 in SARS-CoV-2 evolution",
@@ -1643,7 +1652,7 @@
         "2026": 17
       },
       "fetched_at": "2026-12-04T18:19:24.187518+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Quantifying within-host diversity of H5N1 influenza viruses in humans and poultry in Cambodia",
@@ -1661,7 +1670,7 @@
         "2026": 7
       },
       "fetched_at": "2026-10-21T09:33:59.704441+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Evolution and rapid spread of a reassortant A (H3N2) virus that predominated the 2017\u20132018 influenza season",
@@ -1680,7 +1689,7 @@
         "2026": 7
       },
       "fetched_at": "2026-12-03T00:59:29.221140+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "SwabExpress: an end-to-end protocol for extraction-free COVID-19 testing",
@@ -1697,7 +1706,7 @@
         "2026": 4
       },
       "fetched_at": "2026-10-31T09:26:14.829700+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Simultaneously estimating evolutionary history and repeated traits phylogenetic signal: applications to viral and host phenotypic evolution",
@@ -1719,7 +1728,7 @@
         "2025": 1
       },
       "fetched_at": "2026-10-11T08:46:52.567528+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Limited predictability of amino acid substitutions in seasonal influenza viruses",
@@ -1737,7 +1746,7 @@
         "2026": 6
       },
       "fetched_at": "2026-11-03T09:23:41.996134+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Fitness models provide accurate short-term forecasts of SARS-CoV-2 variant frequency",
@@ -1751,7 +1760,7 @@
         "2026": 21
       },
       "fetched_at": "2026-12-03T00:57:30.716495+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Evaluating specimen quality and results from a community-wide, home-based respiratory surveillance study",
@@ -1768,7 +1777,7 @@
         "2026": 4
       },
       "fetched_at": "2026-10-31T09:26:24.922774+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Genomic epidemiology supports multiple introductions and cryptic transmission of Zika virus in Colombia",
@@ -1786,7 +1795,7 @@
         "2026": 5
       },
       "fetched_at": "2026-10-17T09:29:54.231807+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Real-time analysis and visualization of pathogen sequence data",
@@ -1804,7 +1813,7 @@
         "2026": 3
       },
       "fetched_at": "2026-10-11T08:47:03.275118+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Inferring variant-specific effective reproduction numbers from combined case and sequencing data",
@@ -1820,7 +1829,7 @@
         "2026": 4
       },
       "fetched_at": "2026-10-11T08:47:05.392217+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Time dependence of evolutionary metrics during the 2009 pandemic influenza virus outbreak",
@@ -1843,7 +1852,7 @@
         "2026": 2
       },
       "fetched_at": "2026-10-11T08:47:09.696194+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Overdispersion of the Molecular Clock: Temporal Variation of Gene-Specific Substitution Rates inDrosophila",
@@ -1871,7 +1880,7 @@
         "2026": 1
       },
       "fetched_at": "2026-10-11T08:47:11.843742+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Specific allelic discrimination of N501Y and other SARS\u2010CoV\u20102 mutations by ddPCR detects B. 1.1. 7 lineage in Washington State",
@@ -1888,7 +1897,7 @@
         "2026": 1
       },
       "fetched_at": "2026-10-11T08:47:14.017638+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Helicobacter pylori diversification during chronic infection within a single host generates sub-populations with distinct phenotypes",
@@ -1904,7 +1913,7 @@
         "2026": 13
       },
       "fetched_at": "2026-12-05T18:18:50.762753+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "dms-view: Interactive visualization tool for deep mutational scanning data",
@@ -1921,7 +1930,7 @@
         "2025": 1
       },
       "fetched_at": "2026-12-07T18:19:39.458540+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Massive iatrogenic outbreak of human immunodeficiency virus type 1 in rural Cambodia, 2014\u20132015",
@@ -1940,7 +1949,7 @@
         "2026": 1
       },
       "fetched_at": "2026-10-11T08:47:16.141388+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Effects of weather-related social distancing on city-scale transmission of respiratory viruses: a retrospective cohort study",
@@ -1958,7 +1967,7 @@
         "2026": 2
       },
       "fetched_at": "2026-10-11T08:47:18.280883+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Early prediction of antigenic transitions for influenza A/H3N2",
@@ -1977,7 +1986,7 @@
         "2026": 2
       },
       "fetched_at": "2026-10-11T08:47:22.525595+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Characterising the epidemic spread of influenza A/H3N2 within a city through phylogenetics",
@@ -1994,7 +2003,7 @@
         "2026": 5
       },
       "fetched_at": "2026-12-03T18:17:40.641300+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Estimating the reproduction number and transmission heterogeneity from the size distribution of clusters of identical pathogen sequences",
@@ -2009,7 +2018,7 @@
         "2026": 9
       },
       "fetched_at": "2026-10-11T08:47:26.813362+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Genomic surveillance of SARS-CoV-2 Omicron variants on a university campus",
@@ -2025,7 +2034,7 @@
         "2026": 5
       },
       "fetched_at": "2026-12-03T18:17:50.920214+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "SARS-CoV-2 epidemiology on a public university campus in Washington State",
@@ -2042,7 +2051,7 @@
         "2026": 2
       },
       "fetched_at": "2026-12-03T18:18:01.215492+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Geography and host species shape the evolutionary dynamics of U genogroup infectious hematopoietic necrosis virus",
@@ -2063,7 +2072,7 @@
         "2026": 5
       },
       "fetched_at": "2026-10-12T17:22:49.971620+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Incidence of medically attended acute respiratory illnesses due to respiratory viruses across the life course during the 2018/19 influenza season",
@@ -2080,7 +2089,7 @@
         "2026": 4
       },
       "fetched_at": "2026-10-12T17:22:52.117420+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Repeated introductions and intensive community transmission fueled a mumps virus outbreak in Washington State",
@@ -2097,7 +2106,7 @@
         "2026": 4
       },
       "fetched_at": "2026-10-17T09:30:14.358250+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Evolvability of Hsp70 Expression under Artificial Selection for Inducible Thermotolerance in Independent Populations ofDrosophila melanogaster",
@@ -2125,7 +2134,7 @@
         "2025": 2
       },
       "fetched_at": "2026-10-12T17:22:56.408845+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Remote household observation for noninfluenza respiratory viral illness",
@@ -2142,7 +2151,7 @@
         "2026": 3
       },
       "fetched_at": "2026-10-31T09:26:55.201661+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "High-throughput neutralization measurements correlate strongly with evolutionary success of human influenza strains",
@@ -2155,7 +2164,7 @@
         "2026": 18
       },
       "fetched_at": "2026-12-03T18:18:11.490759+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Nomenclature for tracking of genetic variation of seasonal influenza viruses",
@@ -2168,7 +2177,7 @@
         "2026": 21
       },
       "fetched_at": "2026-12-03T00:56:29.084516+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Diagnostic accuracy of an at-home, rapid self-test for influenza: prospective comparative accuracy study",
@@ -2184,7 +2193,7 @@
         "2026": 5
       },
       "fetched_at": "2026-12-03T18:18:21.689859+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Interactions among 17 respiratory pathogens: a cross-sectional study using clinical and community surveillance data",
@@ -2200,7 +2209,7 @@
         "2026": 3
       },
       "fetched_at": "2026-10-12T17:22:58.564561+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Local-scale phylodynamics reveal differential community impact of SARS-CoV-2 in a metropolitan US county",
@@ -2215,7 +2224,7 @@
         "2026": 7
       },
       "fetched_at": "2026-12-03T18:18:31.962282+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Overdispersion of the molecular clock varies between yeast, Drosophila and mammals",
@@ -2240,7 +2249,7 @@
         "2026": 2
       },
       "fetched_at": "2026-10-12T17:23:02.858538+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Sentinel surveillance system implementation and evaluation for SARS-CoV-2 genomic data, Washington, USA, 2020\u20132021",
@@ -2255,7 +2264,7 @@
         "2026": 6
       },
       "fetched_at": "2026-12-03T18:18:42.372753+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Trends in risk factors and symptoms associated with SARS-CoV-2 and rhinovirus test positivity in King County, Washington, June 2020 to July 2022",
@@ -2270,7 +2279,7 @@
         "2026": 5
       },
       "fetched_at": "2026-12-03T00:57:35.852996+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Timely vaccine strain selection and genomic surveillance improve evolutionary forecast accuracy of seasonal influenza A/H3N2",
@@ -2283,7 +2292,7 @@
         "2026": 12
       },
       "fetched_at": "2026-12-03T00:57:40.984613+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "MASCOT-Skyline integrates population and migration dynamics to enhance phylogeographic reconstructions",
@@ -2297,7 +2306,7 @@
         "2026": 13
       },
       "fetched_at": "2026-12-07T18:19:49.802676+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Fine-scale patterns of SARS-CoV-2 spread from identical pathogen sequences",
@@ -2310,7 +2319,7 @@
         "2026": 12
       },
       "fetched_at": "2026-12-03T00:57:46.112580+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "A remote household\u2010based approach to influenza self\u2010testing and antiviral treatment",
@@ -2326,7 +2335,7 @@
         "2026": 6
       },
       "fetched_at": "2026-12-03T18:18:52.654306+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Cross-Sectional Prevalence of SARS-CoV-2 Among Skilled Nursing Facility Employees and Residents Across Facilities in Seattle: Weil et al.",
@@ -2343,7 +2352,7 @@
         "2025": 1
       },
       "fetched_at": "2026-10-12T17:23:18.055099+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Seasonality in the migration and establishment of H3N2 Influenza lineages with epidemic growth and decline",
@@ -2364,7 +2373,7 @@
         "2026": 1
       },
       "fetched_at": "2026-10-12T17:23:20.209693+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Seasonal influenza circulation patterns and projections for February 2024 to February 2025",
@@ -2378,7 +2387,7 @@
         "2026": 4
       },
       "fetched_at": "2026-12-03T18:19:02.922699+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Estimating vaccine-driven selection in seasonal influenza",
@@ -2398,7 +2407,7 @@
         "2026": 2
       },
       "fetched_at": "2026-10-12T17:23:29.285521+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Genomic heterogeneity in the density of noncoding single-nucleotide and microsatellite polymorphisms in Plasmodium falciparum",
@@ -2418,7 +2427,7 @@
         "2026": 1
       },
       "fetched_at": "2026-10-12T17:23:31.421379+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "CpG-creating mutations are costly in many human viruses",
@@ -2435,7 +2444,7 @@
         "2025": 1
       },
       "fetched_at": "2026-10-12T17:23:35.710139+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "LB21. The seattle flu study: a community-based study of influenza",
@@ -2452,7 +2461,7 @@
         "2026": 1
       },
       "fetched_at": "2026-10-31T09:27:55.778041+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Near real-time data on the human neutralizing antibody landscape to influenza virus to inform vaccine-strain selection in September 2025",
@@ -2465,7 +2474,7 @@
         "2026": 11
       },
       "fetched_at": "2026-10-12T17:23:39.982093+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Integrating dynamical modeling and phylogeographic inference to characterize global influenza circulation",
@@ -2479,7 +2488,7 @@
         "2026": 8
       },
       "fetched_at": "2026-10-21T09:34:50.306418+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Seattle Flu Study-Swab and Send: Study protocol for at-home surveillance methods to estimate the burden of respiratory pathogens on a City-Wide Scale",
@@ -2495,7 +2504,7 @@
         "2026": 1
       },
       "fetched_at": "2026-12-03T18:19:13.211376+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Did a single amino acid change make Ebola virus more virulent?",
@@ -2512,7 +2521,7 @@
         "2026": 1
       },
       "fetched_at": "2026-10-12T17:23:44.250727+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Phylowood: interactive web-based animations of biogeographic and phylogeographic histories",
@@ -2529,7 +2538,7 @@
         "2023": 1
       },
       "fetched_at": "2026-10-12T17:23:46.379640+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Tracing the Origin, Spread, and Molecular Evolution of Zika Virus in Puerto Rico, 2016\u20132017",
@@ -2544,7 +2553,7 @@
         "2026": 2
       },
       "fetched_at": "2026-10-12T17:23:50.650251+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Fitting stochastic epidemic models to gene genealogies using linear noise approximation",
@@ -2559,7 +2568,7 @@
         "2025": 3
       },
       "fetched_at": "2026-10-12T17:23:54.941693+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Seasonal influenza circulation patterns and projections for Feb 2018 to Feb 2019",
@@ -2574,7 +2583,7 @@
         "2025": 1
       },
       "fetched_at": "2026-10-12T17:23:57.069207+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Epidemiological and evolutionary analysis of the 2014 Ebola virus outbreak",
@@ -2589,7 +2598,7 @@
         "2022": 1
       },
       "fetched_at": "2026-10-12T17:23:59.202218+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Changing genomic epidemiology of COVID-19 in long-term care facilities during the 2020\u20132022 pandemic, Washington State",
@@ -2603,7 +2612,7 @@
         "2026": 4
       },
       "fetched_at": "2026-12-03T18:19:23.458737+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Bayesian nonparametric clustering in phylogenetics: modeling antigenic evolution in influenza",
@@ -2620,7 +2629,7 @@
         "2026": 1
       },
       "fetched_at": "2026-12-03T18:19:33.764053+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Seasonal influenza viruses show distinct adaptive dynamics during growth in chicken eggs",
@@ -2632,7 +2641,7 @@
         "2026": 7
       },
       "fetched_at": "2026-12-03T18:19:44.059046+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Clinical and Genomic Epidemiology of Coxsackievirus A21 and Enterovirus D68 in Homeless Shelters, King County, Washington, USA, 2019\u20132021",
@@ -2645,7 +2654,7 @@
         "2026": 6
       },
       "fetched_at": "2026-12-03T18:19:54.361053+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Comparative diagnostic utility of SARS-CoV-2 rapid antigen and molecular testing in a community setting",
@@ -2659,7 +2668,7 @@
         "2026": 3
       },
       "fetched_at": "2026-10-31T09:28:05.870813+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Joint visualization of seasonal influenza serology and phylogeny to inform vaccine composition",
@@ -2674,7 +2683,7 @@
         "2026": 1
       },
       "fetched_at": "2026-10-31T09:28:15.964520+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Dimensionality reduction distills complex evolutionary relationships in seasonal influenza and SARS-CoV-2",
@@ -2687,7 +2696,7 @@
         "2026": 4
       },
       "fetched_at": "2026-10-12T17:24:11.997932+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Seasonal influenza circulation patterns and projections for September 2019 to September 2020",
@@ -2701,7 +2710,7 @@
         "2024": 1
       },
       "fetched_at": "2026-10-12T17:24:14.133224+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Seasonal influenza circulation patterns and projections for Sep 2017 to Sep 2018",
@@ -2717,7 +2726,7 @@
         "2024": 1
       },
       "fetched_at": "2026-10-12T17:24:16.288659+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Near real-time data on the human neutralizing antibody landscape to influenza virus as of early 2026 to inform vaccine-strain selection",
@@ -2729,7 +2738,7 @@
         "2026": 5
       },
       "fetched_at": "2026-10-12T17:24:18.471533+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Quantifying plasmid movement in drug-resistantShigellaspecies using phylodynamic inference",
@@ -2743,7 +2752,7 @@
         "2026": 4
       },
       "fetched_at": "2026-12-03T18:20:04.605522+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Nonparametric Bayesian grouping methods for spatial time-series data",
@@ -2758,7 +2767,7 @@
         "2017": 1
       },
       "fetched_at": "2026-10-12T17:24:22.770548+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Viral introductions and return to baseline sexual behaviors maintain low-level mpox incidence in Los Angeles",
@@ -2770,7 +2779,7 @@
         "2026": 5
       },
       "fetched_at": "2026-12-03T18:20:14.887593+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Nextstrain automates real-time phylodynamic analysis of open data for endemic and emerging pathogens",
@@ -2782,7 +2791,7 @@
         "2026": 5
       },
       "fetched_at": "2026-12-03T00:57:51.234462+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Viral genome sequencing places White House COVID-19 outbreak into phylogenetic context",
@@ -2797,7 +2806,7 @@
         "2025": 1
       },
       "fetched_at": "2026-10-12T17:24:27.049692+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Genetic characterization of the Zika virus epidemic in the US Virgin Islands",
@@ -2812,7 +2821,7 @@
         "2022": 1
       },
       "fetched_at": "2026-10-12T17:24:29.178491+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "The hidden history of HIV-1: Establishment and early spread of the AIDS pandemic",
@@ -2826,7 +2835,7 @@
         "2017": 1
       },
       "fetched_at": "2026-10-12T17:24:31.326282+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "SARS-CoV-2 diversity and transmission on a university campus across two academic years during the pandemic",
@@ -2838,7 +2847,7 @@
         "2026": 4
       },
       "fetched_at": "2026-12-03T18:20:25.190417+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Genomic analysis of nCoV spread. Situation report 2020-01-23.",
@@ -2850,7 +2859,7 @@
         "2020": 4
       },
       "fetched_at": "2026-10-12T17:24:33.470476+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "HIV epidemiology",
@@ -2864,7 +2873,7 @@
         "2021": 1
       },
       "fetched_at": "2026-10-12T17:24:35.609378+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Strain-specific differences in the response to egg-derived versus recombinant protein influenza vaccines",
@@ -2876,7 +2885,7 @@
         "2026": 3
       },
       "fetched_at": "2026-11-03T09:24:12.167365+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Frequency dynamics predict viral fitness, antigenic relationships and epidemic growth",
@@ -2888,7 +2897,7 @@
         "2026": 3
       },
       "fetched_at": "2026-10-12T17:24:39.897142+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "High-resolution influenza mapping of a city reveals socioeconomic determinants of transmission within and between urban quarters",
@@ -2902,7 +2911,7 @@
         "2022": 1
       },
       "fetched_at": "2026-10-12T17:24:44.154550+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Clustered mutations at the murine and human IgH locus exhibit significant linkage consistent with templated mutagenesis",
@@ -2916,7 +2925,7 @@
         "2024": 1
       },
       "fetched_at": "2026-10-12T17:24:46.280712+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Collaborative estimation and evaluation of SARS-CoV-2 variant nowcasting in the United States",
@@ -2928,7 +2937,7 @@
         "2026": 2
       },
       "fetched_at": "2026-12-03T00:57:56.377380+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Author Correction: Positive selection underlies repeated knockout of ORF8 in SARS-CoV-2 evolution",
@@ -2941,7 +2950,7 @@
         "2026": 1
       },
       "fetched_at": "2026-10-12T17:24:52.701514+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Correction: evidence for adaptive evolution in the receptor-binding domain of seasonal coronaviruses OC43 and 229e",
@@ -2954,7 +2963,7 @@
         "2024": 1
       },
       "fetched_at": "2026-10-12T17:24:54.849374+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Characterizing the informativeness of pathogen genome sequence datasets about transmission between population groups",
@@ -2966,7 +2975,7 @@
         "2026": 1
       },
       "fetched_at": "2026-12-03T18:20:35.415340+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "antigen-prime: Simulating coupled genetic and antigenic evolution of influenza virus",
@@ -2978,7 +2987,7 @@
         "2026": 1
       },
       "fetched_at": "2026-10-12T17:24:56.984494+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Fitness flux in SARS-CoV-2 and influenza H3N2",
@@ -2990,7 +2999,7 @@
         "2026": 1
       },
       "fetched_at": "2026-12-03T18:20:45.665711+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "RSV Molecular Epidemiology Pre\u2010and Post\u2010COVID\u201019 Pandemic Periods in Seattle, Washington, USA",
@@ -2999,7 +3008,7 @@
       "total_citations": 0,
       "listed_citations": 0,
       "citations_by_year": {},
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Hidden Markov models detect recombination and ancestry of SARS-CoV-2",
@@ -3009,7 +3018,7 @@
       "listed_citations": 0,
       "citations_by_year": {},
       "fetched_at": "2026-10-12T17:22:49.850497+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Next-substitution prediction maps protein fitness landscapes",
@@ -3018,7 +3027,7 @@
       "total_citations": 0,
       "listed_citations": 0,
       "citations_by_year": {},
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Mechanistically Understanding How a Biological Language Model Predicts Beneficial Mutations",
@@ -3027,7 +3036,7 @@
       "total_citations": 0,
       "listed_citations": 0,
       "citations_by_year": {},
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "SARS-CoV-2 saltational events are recurrent and trace to persistent human infections",
@@ -3037,7 +3046,7 @@
       "listed_citations": 0,
       "citations_by_year": {},
       "fetched_at": "2026-10-12T17:22:49.850499+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "BEFORE THE FLOOD",
@@ -3047,7 +3056,7 @@
       "listed_citations": 0,
       "citations_by_year": {},
       "fetched_at": "2026-10-12T17:22:49.850500+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Data from: The early spread and epidemic ignition of HIV-1 in human populations",
@@ -3057,7 +3066,7 @@
       "listed_citations": 0,
       "citations_by_year": {},
       "fetched_at": "2026-10-12T17:22:49.850501+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Data from: adaptive evolution and environmental durability jointly structure phylodynamic patterns in avian influenza viruses",
@@ -3067,7 +3076,7 @@
       "listed_citations": 0,
       "citations_by_year": {},
       "fetched_at": "2026-10-12T17:22:49.850501+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Data from: Seasonality in the migration and establishment of H3N2 Influenza lineages with epidemic growth and decline",
@@ -3076,7 +3085,7 @@
       "total_citations": 0,
       "listed_citations": 0,
       "citations_by_year": {},
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "requirements for the degree of Doctor of Philosophy University of Washington 2020 Reading Committee",
@@ -3085,7 +3094,7 @@
       "total_citations": 0,
       "listed_citations": 0,
       "citations_by_year": {},
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Dissecting the clinical significance of evolving pathogen diversity Cassia Wagner A dissertation",
@@ -3095,7 +3104,7 @@
       "listed_citations": 0,
       "citations_by_year": {},
       "fetched_at": "2026-10-12T17:22:49.850502+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Signatures of adaptive evolution in the genetic sequences of human pathogenic RNA viruses Kathryn E. Kistler A dissertation",
@@ -3105,7 +3114,7 @@
       "listed_citations": 0,
       "citations_by_year": {},
       "fetched_at": "2026-10-12T17:22:49.850503+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Katherine S. Xue",
@@ -3115,7 +3124,7 @@
       "listed_citations": 0,
       "citations_by_year": {},
       "fetched_at": "2026-10-12T17:22:49.850504+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Supplementary information for: Characterizing the informativeness of pathogen genome sequence datasets about transmission between population groups",
@@ -3125,7 +3134,7 @@
       "listed_citations": 0,
       "citations_by_year": {},
       "fetched_at": "2026-10-12T17:22:49.850505+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "Hidden Markov models detect recombination and ancestry of",
@@ -3135,7 +3144,7 @@
       "listed_citations": 0,
       "citations_by_year": {},
       "fetched_at": "2026-10-12T17:22:49.850506+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     },
     {
       "title": "ChrisgKent/hbv-fieldbioinfomatics: 1.4",
@@ -3145,7 +3154,7 @@
       "listed_citations": 0,
       "citations_by_year": {},
       "fetched_at": "2026-10-12T17:22:49.850506+00:00",
-      "scraped_at": "2026-12-08T18:17:14.533497+00:00"
+      "scraped_at": "2026-12-11T18:23:24.782231+00:00"
     }
   ]
 }
